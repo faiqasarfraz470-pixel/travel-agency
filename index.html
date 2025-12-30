@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sky Travel Agency</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- TensorFlow.js for simple ML demo -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest"></script>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Sky Travel Agency</h1>
+        <p>Your Journey Starts Here</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Packages</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Explore the World</h2>
+        <p>Best travel packages at affordable prices</p>
+        <button onclick="bookPackage()">Book Now</button>
+    </section>
+
+    <!-- Services -->
+    <section class="services">
+        <h2>Our Services</h2>
+        <div class="box">Air Tickets</div>
+        <div class="box">Hotel Booking</div>
+        <div class="box">Visa Services</div>
+        <div class="box">Tour Packages</div>
+    </section>
+
+    <!-- Packages -->
+    <section class="packages">
+        <h2>Popular Packages</h2>
+        <div class="package">
+            <h3>Dubai Tour</h3>
+            <p>5 Days – Rs 150,000</p>
+        </div>
+        <div class="package">
+            <h3>Turkey Tour</h3>
+            <p>7 Days – Rs 250,000</p>
+        </div>
+        <div class="package">
+            <h3>Umrah Package</h3>
+            <p>10 Days – Rs 300,000</p>
+        </div>
+    </section>
+
+    <!-- ML Recommendation -->
+    <section class="recommendation">
+        <h2>Recommended Destination</h2>
+        <input type="text" id="preference" placeholder="Enter type: beach / city / adventure">
+        <button onclick="recommendDestination()">Get Recommendation</button>
+        <p id="recommendationResult"></p>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact">
+        <h2>Contact Us</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+        <p id="response"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Sky Travel Agency</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<button onclick="predictDestination()">Get Recommendation</button>

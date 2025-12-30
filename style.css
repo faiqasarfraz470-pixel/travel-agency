@@ -1,0 +1,93 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #0b5ed7;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: #003f88;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    background-color: #e0ebff;
+    text-align: center;
+    padding: 40px;
+}
+
+.hero button {
+    padding: 10px 20px;
+    background-color: #0b5ed7;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.services, .packages, .recommendation, .contact {
+    padding: 20px;
+    text-align: center;
+}
+
+.services .box, .package {
+    display: inline-block;
+    background: white;
+    margin: 10px;
+    padding: 20px;
+    width: 150px;
+    box-shadow: 0 0 5px gray;
+}
+
+.contact input, .contact textarea {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    width: 80%;
+}
+
+.contact button {
+    padding: 10px 20px;
+    background-color: #0b5ed7;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #003f88;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+/* Mobile Responsive */
+@media only screen and (max-width: 768px) {
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .services .box,
+    .package {
+        width: 80%;
+        margin: 10px auto;
+    }
+
+    .contact input, .contact textarea {
+        width: 95%;
+    }
+}
